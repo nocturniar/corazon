@@ -1,0 +1,132 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    background: #fff8f5;
+    font-family: Georgia, serif;
+    color: #674b4b;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 25px;
+}
+
+.contenedor {
+    width: 100%;
+    max-width: 500px;
+    text-align: center;
+}
+
+.subtitulo {
+    font-family: Arial, sans-serif;
+    font-size: 10px;
+    letter-spacing: 4px;
+    color: #b78b8b;
+    margin-bottom: 35px;
+}
+
+.corazon {
+    width: 220px;
+    margin: 0 auto 25px;
+}
+
+.dibujo-corazon {
+    width: 100%;
+    overflow: visible;
+}
+
+.dibujo-corazon path {
+    fill: transparent;
+    stroke: #c76b78;
+    stroke-width: 2;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+
+    stroke-dasharray: 600;
+    stroke-dashoffset: 600;
+
+    animation: dibujar 3s ease forwards;
+}
+
+@keyframes dibujar {
+    to {
+        stroke-dashoffset: 0;
+    }
+}
+
+h1 {
+    font-size: 25px;
+    font-weight: normal;
+    margin-bottom: 15px;
+}
+
+.texto {
+    font-size: 15px;
+    line-height: 1.8;
+    color: #987c7c;
+    margin-bottom: 30px;
+}
+
+button {
+    background: #c76b78;
+    color: white;
+    border: none;
+    border-radius: 30px;
+    padding: 14px 28px;
+    font-size: 14px;
+    cursor: pointer;
+    font-family: Arial, sans-serif;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #a94f60;
+    transform: scale(1.04);
+}
+
+#dedicatoria {
+    margin-top: 35px;
+    padding: 25px;
+    border-top: 1px solid #ead4d2;
+    animation: aparecer 1s ease;
+}
+
+#dedicatoria h2 {
+    font-size: 23px;
+    font-weight: normal;
+    color: #b65f6d;
+    margin-bottom: 20px;
+}
+
+#dedicatoria p {
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+.firma {
+    margin-top: 20px;
+    font-style: italic;
+    color: #b65f6d;
+}
+
+.oculto {
+    display: none;
+}
+
+@keyframes aparecer {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
